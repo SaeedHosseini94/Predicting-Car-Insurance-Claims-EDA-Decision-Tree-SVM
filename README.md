@@ -4,7 +4,7 @@ Predicting whether a customer will file a car insurance claim, using a **Decisio
 
 - **Notebook:** [`car-insurance-claim-prediction.ipynb`](car-insurance-claim-prediction.ipynb)
 - **Kaggle:** https://www.kaggle.com/code/ssaeedhm/predicting-car-insurance-claims
-- **LinkedIn post:** <!-- optional: paste post link here -->
+- **LinkedIn post:** https://lnkd.in/p/d_-QKSGE
 
 ## Dataset
 
