@@ -2,8 +2,8 @@
 
 Predicting whether a customer will file a car insurance claim, using a **Decision Tree** and a **Linear SVM**, with hyperparameter tuning via **GridSearchCV**.
 
-- **Notebook:** [`Car_Insurance_Claim_Analysis.ipynb`](Car_Insurance_Claim_Analysis.ipynb)
-- **Kaggle:** <!-- paste Kaggle notebook link here -->
+- **Notebook:** [`car-insurance-claim-prediction.ipynb`](car-insurance-claim-prediction.ipynb)
+- **Kaggle:** https://www.kaggle.com/code/ssaeedhm/predicting-car-insurance-claims
 - **LinkedIn post:** <!-- optional: paste post link here -->
 
 ## Dataset
@@ -14,7 +14,6 @@ Predicting whether a customer will file a car insurance claim, using a **Decisio
 - **Features (18):** age, gender, race, driving experience, education, income, credit score, vehicle ownership, vehicle year, marital status, children, postal code, annual mileage, vehicle type, speeding violations, DUIs and past accidents
 - `ID` is only an identifier and is dropped.
 
-<!-- Add the dataset source and license here before publishing. -->
 
 ## Workflow
 
@@ -60,7 +59,6 @@ Test set: 1,172 samples (586 per class).
 ```
 .
 ├── Car_Insurance_Claim_Analysis.ipynb   # full analysis with comments and interpretation
-├── Car_Insurance_Claim_1.csv            # dataset (see note above)
 ├── requirements.txt
 └── output_files/
     ├── figures/                         # all plots (PNG)
